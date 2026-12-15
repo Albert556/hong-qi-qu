@@ -1,0 +1,276 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "渠首（侯壁断）",
+    "type": "渠首枢纽",
+    "branch": "总干渠",
+    "coord_confidence": "high",
+    "note": "浊漳河右岸；渠首枢纽1960-02-10动工、05-01竣工。",
+    "source_ids": "S01;S04;S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6186,
+     36.35929
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "青年洞",
+    "type": "隧洞",
+    "branch": "总干渠",
+    "coord_confidence": "high",
+    "note": "卢家拐村西；长616/623米、宽6.2/6.3米、高5米；1961-07-15凿通；距渠源约24.5公里。",
+    "source_ids": "S01;S06;S30"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.75993,
+     36.35641
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "空心坝",
+    "type": "坝/交叉工程",
+    "branch": "总干渠",
+    "coord_confidence": "medium",
+    "note": "白家庄村西浊河上；长166米，底宽20.3米，高6米；1964-04-05竣工；洪水走坝顶、渠水穿坝中。",
+    "source_ids": "S01;S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7438,
+     36.2558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "南谷洞水库·十孔渡槽",
+    "type": "水库/渡槽",
+    "branch": "总干渠",
+    "coord_confidence": "medium",
+    "note": "南谷洞水库下游700米；渡槽长130米、宽11.42米、高11.4米、10孔、单跨9米；1961-08竣工。",
+    "source_ids": "S01;S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7558,
+     36.2239
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "分水岭·分水闸",
+    "type": "分水枢纽",
+    "branch": "总干渠",
+    "coord_confidence": "high",
+    "note": "总干渠终点；1965-03建分水闸；一、二干渠在此分流，三干渠在此上游约560米处分出；今红旗渠纪念馆/分水苑。",
+    "source_ids": "S01;S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8091,
+     36.2317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "桃园渡桥",
+    "type": "渡槽",
+    "branch": "一干渠",
+    "coord_confidence": "medium",
+    "note": "桃园村南桃园河上；长100米、宽6米、总高24米、7孔、净跨8米；桥下排洪、槽中输水、桥顶行路；1966-04-01竣工。",
+    "source_ids": "S01;S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7275,
+     36.0521
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "红英汇流",
+    "type": "汇流",
+    "branch": "一干渠",
+    "coord_confidence": "high",
+    "note": "合涧镇西上庄村南；一干渠与英雄渠汇合；一干渠全长39.7公里。",
+    "source_ids": "S06;S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.75004,
+     35.97674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "夺丰渡槽",
+    "type": "渡槽",
+    "branch": "二干渠",
+    "coord_confidence": "medium",
+    "note": "河顺镇东皇墓（东皇木）村东北；长413米、宽4米、最高14米、50孔；1966-04-05竣工。",
+    "source_ids": "S01;S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9341,
+     36.1344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "曙光洞",
+    "type": "隧洞",
+    "branch": "三干渠",
+    "coord_confidence": "medium",
+    "note": "三干渠穿过卢寨岭；起于下燕科村南、止于东卢寨村东；长3898米、宽2米、高2米；1964-11-17动工、1966-04-05竣工；红旗渠最长隧洞。",
+    "source_ids": "S01;S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8602,
+     36.2468
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "曙光渡槽",
+    "type": "渡槽",
+    "branch": "三干渠",
+    "coord_confidence": "low",
+    "note": "东岗镇东约4公里丁冶岭南、北丁冶村附近；长550米、最高16米、20孔；1969-04-03动工、06-25建成。",
+    "source_ids": "S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9661,
+     36.2571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "马店村（二干渠终点）",
+    "type": "渠尾/村庄",
+    "branch": "二干渠",
+    "coord_confidence": "medium",
+    "note": "横水镇马店村东；二干渠全长47.6公里。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9721,
+     36.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "东卢寨村（三干渠终点）",
+    "type": "渠尾/村庄",
+    "branch": "三干渠",
+    "coord_confidence": "medium",
+    "note": "东岗镇东卢寨村东；三干渠全长10.9公里。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.88632,
+     36.26535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "合涧镇上庄（一干渠末段）",
+    "type": "渠尾/村庄",
+    "branch": "一干渠",
+    "coord_confidence": "high",
+    "note": "一干渠末段、红英汇流处；全长39.7公里。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.75004,
+     35.97674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "林州市城区（原林县城）",
+    "type": "城镇",
+    "branch": "—",
+    "coord_confidence": "low",
+    "note": "原城关公社/县城；今林州市城区。",
+    "source_ids": "S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.81054,
+     36.06739
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "石板岩镇",
+    "type": "城镇",
+    "branch": "—",
+    "coord_confidence": "high",
+    "note": "深山区；石板岩公社全境不在红旗渠直接受益范围；石板房民居参考。",
+    "source_ids": "S02;S15;S35"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.71948,
+     36.16598
+    ]
+   }
+  }
+ ],
+ "name": "红旗渠项目：key_sites"
+}

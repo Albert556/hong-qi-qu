@@ -1,0 +1,449 @@
+{
+  "meta": {
+    "project": "红旗渠四场景三维复原与宣传视频",
+    "compiled": "2026-12-15",
+    "compiler": "DeepSeek Harness research session",
+    "scope": "历史背景、工程数据、渠线、受益村庄、精神内涵、建模/视频创作依据",
+    "note": "优先使用政府、水利部门、新华社等来源；相互矛盾的统计口径列在 caveats 中，视频文案应采用 recommended_wording。"
+  },
+  "canonical_numbers_for_video": {
+    "main_canal_km": 70.6,
+    "three_main_branches_km": {
+      "first": 39.7,
+      "second": 47.6,
+      "third": 10.9
+    },
+    "canal_system_total_km": 1525.6,
+    "canal_system_with_farm_channels_km": 4013.6,
+    "construction_years": "1960-02—1969-07（近十年）",
+    "main_canal_water_date": "1965-04-05",
+    "three_branches_water_date": "1966-04-20",
+    "participants": "约30万人（全县约50万人）",
+    "deaths_on_site": 81,
+    "seriously_injured": 256,
+    "hills_removed": 1250,
+    "tunnels": 211,
+    "tunnel_length_km": 53.7,
+    "aqueducts": 152,
+    "aqueduct_length_km": 12.5,
+    "structures": 12408,
+    "earth_stone_m3": "约2225万",
+    "total_investment_yuan": 68656400,
+    "state_subsidy_yuan": 10259800,
+    "total_labor_days_wan": 3740.2,
+    "villages_total": 550,
+    "villages_water_scarce": 305,
+    "communes_participating": 15,
+    "communes_benefiting": 14,
+    "brigades_benefiting": 410,
+    "people_drinking_water": "56.7万",
+    "livestock_drinking_water": "37万头",
+    "design_irrigation_mu": "54万亩",
+    "effective_irrigation_mu_current": "46.5万亩",
+    "forest_cover_before": "不足10%（1957年有林地5.54%）",
+    "forest_cover_after": "约40%（2015年前后）；2025年林木覆盖率48.3%",
+    "cumulative_water_km3": 130,
+    "cumulative_irrigated_mu_times": "4700余万亩次",
+    "grain_increase_jin": "80亿斤"
+  },
+  "before_canal": {
+    "terrain": {
+      "mountains_hills_share": "86%",
+      "peaks": 7658,
+      "gullies": 7845,
+      "landform_zones": [
+        "西部中山（太行山主脉）",
+        "南北低山",
+        "东部丘陵",
+        "中部盆地（城关、原康、临淇）"
+      ],
+      "west_elevation_m": "800-1000（局部>1500，最高四方垴1632）",
+      "south_north_low_mountain_m": "500-800",
+      "east_hills_m": "350-500",
+      "basin_area_km2": 286,
+      "basin_share": "14%",
+      "cliff_character": "阶梯状绝壁“嶂”高50-200米；V形峡谷深约500米、宽50-150米；山高沟深、土薄石厚、秃坡宽阔、水源缺乏",
+      "mean_annual_rainfall_mm": 672.1,
+      "rivers": [
+        "浊漳河（境外水源）",
+        "露水河",
+        "淅河",
+        "淇河",
+        "洹河"
+      ]
+    },
+    "water_crisis": {
+      "population": "约50万人",
+      "administrative_villages": 550,
+      "water_scarce_villages": 305,
+      "water_scarce_villages_alternate": 307,
+      "arable_land_mu": "90多万亩",
+      "irrigated_land_mu": "1万多亩",
+      "wheat_yield_per_mu": "七八十市斤",
+      "autumn_grain_yield_per_mu": "百把斤",
+      "annual_water_fetching_labor_days_lost": "约300万个",
+      "fetching_distance": "5-10里，远者二三十里",
+      "live_wells_per_district": "一个区三五万人只有三五眼活水井",
+      "well_queues": "井旁人和水桶排成长队；石头井口被麻绳磨出道道深沟",
+      "droughts": "十年九旱；1959年大旱，淇、淅、洹、露四河断流",
+      "famine_history": "明初至民国九年500年间严重旱灾20多次，人相食5次；1942年逃荒1万多户、饿死1650多人",
+      "social_customs": "惜水如命；客人来了不倒水，亲戚来了不端茶",
+      "sanglinmao_story": "民国初年任村桑耳庄村桑林茂除夕到七里外黄崖泉挑水，等一天挑回一担，儿媳接水时洒光，羞愧悬梁自尽",
+      "niulingshan_story": "任村牛岭山村因缺水，40岁以下未婚光棍30多人",
+      "documented_rain_begging_memorial": "合涧小寨村清光绪三年荒年碑：“人口无食，十室之邑存二三……揭榆皮以充腹，入庄村而树尽无皮”",
+      "forest_cover": "不足10%；1957年有林地森林覆盖率5.54%，另一地方资料称修渠前约9%"
+    },
+    "village_distribution": {
+      "communes_1960": [
+        "城关",
+        "合涧",
+        "原康",
+        "小店",
+        "茶店",
+        "临淇",
+        "泽下",
+        "东姚",
+        "采桑",
+        "横水",
+        "河顺",
+        "东岗",
+        "任村",
+        "石板岩",
+        "姚村"
+      ],
+      "pattern": "北部沿浊漳河/露水河峡谷与山腰、西部石板岩深山区、东部丘陵、中部盆地均有聚落；山地村庄多依沟谷、山泉和旱井，盆地村庄依赖河流与深井",
+      "housing": "太行山区石板房：石墙、木梁、石板叠顶；石板岩、高家台等传统村落为代表",
+      "water_sources": "活水井、山泉、雨水集蓄旱井/水窖、季节性河道；1959年大旱时河库干涸"
+    }
+  },
+  "construction": {
+    "name_history": "原名“引漳入林”工程；1960年3月盘阳会议上，杨贵提议命名为“红旗渠”并获通过",
+    "start": "1960-02-11（农历正月十五）全面开工；1960-02-10全县广播动员大会、渠首动工",
+    "first_batch_workers": "约3.7万人",
+    "total_participants": "约30万人（全县约50万人）",
+    "communes_participating": 15,
+    "construction_method": "初期全线铺开（长蛇阵），盘阳会议后改为分段突击、集中力量打歼灭战、建成一段放水一段（以水促渠）",
+    "work_conditions": "住山崖、石庵、石洞、土窑、席棚；自带工具和口粮；自己烧石灰、办水泥厂、造炸药、编抬筐、修旧利废",
+    "self_reliance": "总投工约3740.2万工日；投资6865.64万元，其中国家补助1025.98万元（约14.94%）、自筹5839.66万元（约86.06%）",
+    "investment_alt": "另见“总投资12504万元、国家投资4625万元（37%）、社队投资7878万元（63%）”的统计，口径较大，视频建议采用6865.64万元并说明范围",
+    "materials": {
+      "steel_t": 123.5,
+      "cement_t": 6705,
+      "explosives_t": 2740
+    },
+    "accountability": "新华每日电讯称：工程历时十年、总投资6865.64万元，未发生一起贪污或挪用修渠物资事件，账单有整有零",
+    "deaths": 81,
+    "deaths_note": "《红旗渠志》“献身人物名录”记载81名干部和民工在工地献身；另有文章称“189名英雄儿女献出生命”，其中或含伤病后不治者，视频建议用“81位建设者牺牲在工地上”",
+    "oldest_youngest": "年龄最大63岁、最小17岁（部分资料记最大60岁）",
+    "seriously_injured": 256,
+    "key_accidents": {
+      "wujiazhuang": "1960-03-28王家庄隧洞塌方，吴祖太（27岁）、李茂德牺牲",
+      "guduisi": "1960-06-12鸻鹉崖（谷堆寺工地）塌方，9人遇难、3人重伤"
+    },
+    "key_stories": {
+      "wuzutai": "河南原阳人，黄河水利专科学校毕业，红旗渠工程技术人员；王家庄隧洞查看险情时牺牲，年仅27岁",
+      "renyangcheng": "除险队长，腰系绳索在悬崖上除险，多次负伤；2023年去世，享年95岁",
+      "zhangmaijiang": "父亲张运仁修渠牺牲，13岁被母亲送上工地，是年龄最小的建设者之一；1965年为村庄挑回第一担漳河水",
+      "weisanran_weixiuhua": "河顺魏家庄大队支书魏三然身患癌症仍坚持进洞施工，临终叮嘱“凿通隧洞，引水入村”；女儿魏秀花接续奋战，1971年因施工罐车事故牺牲，年仅23岁，怀孕期间仍坚持劳动",
+      "lianqiyun": "女英雄，山石劈落时推开别人，自己左腿粉碎性骨折",
+      "luyin_wangshicun_changgenhu": "农民技术员路银、凿洞能手王师存、放炮能手常根虎等一线英雄"
+    },
+    "tools": [
+      "铁锤",
+      "钢钎",
+      "抬筐",
+      "扁担",
+      "小推车",
+      "土制水平仪",
+      "自制炸药",
+      "自制水泥",
+      "简易拱架"
+    ],
+    "young_tunnel": {
+      "length_m": [
+        616,
+        623
+      ],
+      "width_m": [
+        6.2,
+        6.3
+      ],
+      "height_m": 5,
+      "start": "1960-03（另有资料记1960-02）",
+      "completed": "1961-07-15",
+      "distance_from_source_km": 24.5,
+      "youth_team": 300,
+      "note": "省文旅厅口径起点为1960年2月；红旗渠干部学院口径为1960年3月。"
+    },
+    "unity_tunnel": {
+      "length_m": 26,
+      "height_m": 5,
+      "width_m": 6.3,
+      "start": "1960-11",
+      "completed": "1961-06",
+      "builder": "临淇公社民工",
+      "note": "临淇被资料称为非受益地区，仍派民工参加；洞因纪念团结协作得名"
+    }
+  },
+  "engineering": {
+    "source": "浊漳河（山西省平顺县石城镇侯壁断下），无调节河道自流引水",
+    "source_bed_elevation_m": 464.75,
+    "slope": "总干渠1/8000；部分绝壁和渡槽段1/3620",
+    "total_drop_m": "约8.8-14.7（不同资料；官方设计口径渠首至分水岭落差约9-15米）",
+    "main_canal": {
+      "length_km": 70.6,
+      "bottom_width_m": 8,
+      "wall_height_m": 4.3,
+      "design_flow_m3s": 20,
+      "max_flow_m3s": 23,
+      "normal_water_depth_m": 3.6,
+      "max_water_depth_m": 4,
+      "actual_max_flow_m3s": 18.3,
+      "cliff_section_bottom_width_m": 6.2
+    },
+    "branches": {
+      "first": {
+        "length_km": 39.7,
+        "route": "自分水岭沿林虑山东侧向南，经水河、黑龙庙、田家沟、黄华、桃园、北小庄、温家掌到合涧镇西与英雄渠汇流",
+        "irrigation_mu": "35.2万亩",
+        "upstream_bottom_width_m": 5,
+        "upstream_depth_m": 3.5,
+        "after_huanghua_bottom_width_m": 6,
+        "after_huanghua_depth_m": 2.7,
+        "max_flow_m3s": "14 → 10.3 → 6.8"
+      },
+      "second": {
+        "length_km": 47.6,
+        "route": "自分水岭沿姚村镇东北部猫儿岭，经申家岗、焦家屯、马家山、庞村、皇墓、杨伯山屯、张家井、乔家屯到马店村东",
+        "irrigation_mu": "11.62万亩",
+        "max_flow_m3s": "7.7 → 5.5 → 3.6-2.3",
+        "towns": "任村、姚村、河顺、横水，并向安阳县磊口、马家送水"
+      },
+      "third": {
+        "length_km": 10.9,
+        "route": "从总干渠尾上游560米处右侧分出，向东北经仙岩、下燕科，穿卢寨岭曙光洞到东卢寨",
+        "irrigation_mu": "4.6万亩",
+        "max_flow_m3s": 3.3,
+        "towns": "任村、东岗、河顺"
+      }
+    },
+    "system": {
+      "main_and_submain": {
+        "count": 10,
+        "km": 304.1
+      },
+      "branch": {
+        "count": 51,
+        "km": 524.1
+      },
+      "lateral": {
+        "count": 290,
+        "km": 697.3
+      },
+      "farm": {
+        "count": 4281,
+        "km": 2488
+      },
+      "total_km": 1525.6,
+      "total_with_farm_km": 4013.6,
+      "reservoirs_small": 48,
+      "ponds": 346,
+      "storage_capacity_wan_m3": "3060（其中小型水库1956、塘堰1104，2025年报告）",
+      "storage_capacity_wan_m3_alt": "2381（兴利库容，较老资料）"
+    },
+    "key_works": {
+      "qushou": "拦河溢流坝、引水隧洞、引水渠、进水闸、泄洪冲沙闸；渠首枢纽1960-02-10动工、1960-05-01竣工",
+      "kongxinba": "白家庄村西浊河上；长166米、底宽20.3米、顶宽7米、高6米；洪水从坝顶过、渠水从坝中穿；1964-04-05竣工",
+      "nangudong": "南谷洞水库下游700米十孔渡槽；长130米、宽11.42米、高11.4米、10孔、单跨9米；1961-08竣工",
+      "fenshuizha": "1965-03建；分水岭分水闸；一、二干渠在此分流，三干渠在此上游560米分出",
+      "taoyuan": "桃园渡桥；长100米、宽6米、总高24米、7孔、净跨8米；桥下排洪、槽中输水、桥顶行路；1966-04-01竣工",
+      "hongying": "红英汇流；合涧镇西上庄村南；一干渠与英雄渠汇合；一干渠39.7公里",
+      "duofeng": "夺丰渡槽；长413米、宽4米、最高14米、50孔、单跨5米；1966-04-05竣工",
+      "shuguangdong": "曙光洞；长3898米、宽2米、高2米；1964-11-17—1966-04-05；红旗渠最长隧洞",
+      "shuguangdu": "曙光渡槽；长550米、最高16米、20孔；1969-04-03—06-25",
+      "shuiku": "沿渠一、二类水库48座、塘堰346座，形成“长藤结瓜”灌溉体系"
+    },
+    "total_structures": 12408,
+    "excavation": {
+      "hills": 1250,
+      "tunnels": 211,
+      "tunnel_km": 53.7,
+      "aqueducts": 152,
+      "aqueduct_km": 12.5,
+      "earth_stone_m3": "2225万"
+    },
+    "current_status_2025": {
+      "control_area_km2": 1374,
+      "cultivated_land_wan_mu": 72.34,
+      "design_irrigation_wan_mu": 54,
+      "effective_irrigation_wan_mu": 46.5,
+      "towns": "13个镇4个办事处",
+      "population": "92万人",
+      "annual_water_permit_wan_m3": 19592,
+      "main_crops": [
+        "小麦",
+        "玉米",
+        "棉花",
+        "花生",
+        "大豆"
+      ],
+      "multiple_cropping_index": 1.6,
+      "annual_diversion_2025_wan_m3": 9900,
+      "current_irrigation_notes": "渠首设计流量20m³/s，加大23m³/s；干渠、分干渠10条304.1km，支渠51条524.2km，斗渠290条697.3km，总长1525.6km"
+    }
+  },
+  "after_completion": {
+    "completion_dates": [
+      "1965-04-05总干渠通水",
+      "1966-04-20三条干渠通水",
+      "1969-07干支渠配套基本完成"
+    ],
+    "benefits_historical": {
+      "communes": 14,
+      "brigades": 410,
+      "communes_total": 15,
+      "non_direct_commune": "石板岩（全社不直接受益）",
+      "note": "其余14个公社中，每个公社都有相当部分村庄不能直接受益；临淇等地民工仍参加修渠"
+    },
+    "drinking_water": "56.7万人、37万头家畜（2025年新华社；另有资料写67万人、3.7万头，后者疑似笔误）",
+    "irrigation": "设计灌溉面积54万亩；历史有效灌溉面积54万亩；2025年有效灌溉面积46.5万亩；水浇地面积曾被表述为扩大到60万亩",
+    "grain_yield": "修建前约100公斤/亩 → 1991年476.3公斤/亩",
+    "cumulative": "通水60年累计引水超130亿立方米，灌溉农田4700余万亩次，促进粮食增产80亿斤（截至2025年4月）",
+    "forest": "森林覆盖率由不足10%提升到约40%（2015年前后）；2025年林木覆盖率48.3%；形成“松柏林盖顶、用材林缠腰、经济林铺底”的立体绿化",
+    "crops": [
+      "小麦",
+      "玉米",
+      "谷子",
+      "红薯",
+      "水稻（任村镇古城、前峪一带）",
+      "大豆",
+      "花生",
+      "棉花",
+      "油菜",
+      "芝麻"
+    ],
+    "orchards": [
+      "花椒",
+      "核桃",
+      "柿",
+      "山楂",
+      "板栗",
+      "苹果",
+      "杏",
+      "梨",
+      "桃"
+    ],
+    "water_uses": [
+      "人畜饮水",
+      "农田灌溉",
+      "工业供水",
+      "生态补水",
+      "水力发电"
+    ],
+    "landscape_changes": "荒山披绿、梯田成片、果园和林场兴起；沿渠村庄安水管、吃自来水；水库、塘堰、长藤结瓜形成完整灌溉网络。"
+  },
+  "spirit": {
+    "definition": "自力更生、艰苦创业、团结协作、无私奉献",
+    "status": "中国共产党人精神谱系第一批伟大精神之一（红旗渠精神）",
+    "xi_2022_10_28": "红旗渠精神同延安精神是一脉相承的，是中华民族不可磨灭的历史记忆，永远震撼人心。",
+    "xi_2022_10_28_more": "年轻一代要继承和发扬吃苦耐劳、自力更生、艰苦奋斗的精神，摒弃骄娇二气，像我们的父辈一样把青春热血镌刻在历史的丰碑上。",
+    "xi_2022_10_28_socialism": "社会主义是拼出来、干出来、拿命换来的，不仅过去如此，新时代也是如此。",
+    "xi_2022_10_28_monument": "红旗渠就是纪念碑，记载了林县人不认命、不服输、敢于战天斗地的英雄气概。",
+    "zhou_enlai": "新中国有两大奇迹，一个是南京长江大桥，一个是林县红旗渠。",
+    "zhoudong_quote_alt": "红旗渠是“人工天河”，是中国农民的骄傲。",
+    "slogans": [
+      "宁愿苦战，不愿苦熬",
+      "苦不苦，想想长征两万五；累不累，想想革命老前辈",
+      "为了后辈不受苦，我们就得先受苦",
+      "早动一日工，早引水，早得利",
+      "重新安排林县河山"
+    ],
+    "people_to_remember": [
+      "杨贵（时任林县县委书记，引漳入林主要决策者）",
+      "吴祖太（工程技术人员，牺牲时27岁）",
+      "李茂德（姚村卫生院院长，与吴祖太一同牺牲）",
+      "任羊成（除险队长）",
+      "张买江（13岁上渠的最小建设者之一，特等模范）",
+      "魏三然、魏秀花父女",
+      "李改云（女英雄）",
+      "路银、王师存、常根虎等一线模范"
+    ]
+  },
+  "heritage_status": {
+    "national_key_cultural_relic": "2006-05-25 国务院公布为第六批全国重点文物保护单位",
+    "patriotic_education_base": "1997年 中宣部命名为全国爱国主义教育示范基地",
+    "national_5A": "2016年 红旗渠·太行大峡谷旅游景区获批国家5A级旅游景区",
+    "world_cultural_heritage": "2025年1月“红旗渠河南段”列入《中国世界文化遗产预备名单》，正在申报世界文化遗产（尚未列入）",
+    "china_archives_heritage": "《红旗渠水利工程档案》入选《中国档案文献遗产名录》（据2025年省级党史方志资料）",
+    "world_irrigation_heritage": "未核实：河南日报2025-08-15一文称红旗渠为“世界灌溉工程遗产”，但ICID 2023-2025年中国入选名单中未见红旗渠；且ICID要求工程建成超过100年。视频中不建议使用这一称号，除非获得权威书面确认。"
+  },
+  "design_notes_for_blender": {
+    "scale": "总干渠70.6km、渠底宽8m、墙高4.3m、设计水深3.6m；地形起伏大，建模可用真实DEM + 局部高精度岩壁",
+    "pre_canal": "山体：太行断块山，阶梯状绝壁（嶂50-200m），V形峡谷；植被稀疏、土薄石厚；村庄依沟谷/山脚/盆地分布，石板房、旱井、枯河床、挑水队伍",
+    "canal_route": "渠线沿山腰等高线绕行，视觉上“挂”在峭壁；地图动画从渠首→青年洞→空心坝→南谷洞→分水岭，再分三条干渠；注意纵坡仅约1/8000，整体近水平",
+    "post_completion": "矩形石砌断面、清水满渠（水深约3.6m）、渡槽/隧洞/分水闸/水库塘堰、梯田果园、绿山；色温由干冷转清亮",
+    "villages_benefited": "用真实地名点（桑耳庄、卢家拐、白家庄、桃园、马店、东卢寨等）和14公社410大队的数据，但不要伪造精确灌区边界"
+  },
+  "caveats": [
+    {
+      "topic": "牺牲人数",
+      "data": "81 vs 189",
+      "recommendation": "使用“81位建设者牺牲在工地上”（《红旗渠志》献身人物名录）；189可能含伤病后不治者，若使用需说明口径。"
+    },
+    {
+      "topic": "年龄最大者",
+      "data": "63岁 vs 60岁",
+      "recommendation": "用“最小的只有17岁”最稳妥；如写最大年龄，用63岁并注明出自《红旗渠志》/主流报道。"
+    },
+    {
+      "topic": "渡槽数量",
+      "data": "151座 vs 152座",
+      "recommendation": "视频用“150多座”；数据表用152座（2021年河南省水利厅）。"
+    },
+    {
+      "topic": "总长",
+      "data": "1500km vs 1525.6km vs 4000km",
+      "recommendation": "“渠系总长1525.6公里（总干+干/分干+支+斗）”；加上农渠等约4000公里。不要把农渠算进1500公里。"
+    },
+    {
+      "topic": "总投资/投工",
+      "data": "6865.64万元/3740.2万工日 vs 12504万元/5611万工日",
+      "recommendation": "用6865.64万元（总干+三条干渠+支渠配套，国家补助14.94%）；12504万元可能为更大口径。"
+    },
+    {
+      "topic": "人口/牲畜饮水",
+      "data": "56.7万人/37万头 vs 67万人/3.7万头",
+      "recommendation": "用56.7万人、37万头（2025年新华社）；“67万/3.7万头”疑为旧口径或笔误。"
+    },
+    {
+      "topic": "灌溉面积",
+      "data": "54万亩设计/历史有效；46.5万亩当前有效；60万亩水浇地",
+      "recommendation": "历史成就用54万亩；当前状态用“有效灌溉面积46.5万亩”；“60万亩”可作为水浇地面积表述并注明来源。"
+    },
+    {
+      "topic": "森林覆盖率",
+      "data": "9%/5.54% → 40% vs 林木48.3%",
+      "recommendation": "用“不足10%”起，落到“约40%”；如果要最新数据用“林木覆盖率48.3%”，注意“森林/林木”口径不同。"
+    },
+    {
+      "topic": "受益公社/石板岩/临淇",
+      "data": "14公社410大队；石板岩全社不直接受益；另有“三个公社用不上水”“临淇非受益地区”等说法",
+      "recommendation": "用官方“14个公社410个大队受益”；讲述团结洞时用“有些社队用不上渠水，仍派民工参加”，不要把“临淇完全不受益”说死。"
+    },
+    {
+      "topic": "世界灌溉工程遗产",
+      "data": "河南日报2025-08-15称是；ICID 2023-2025名单未见",
+      "recommendation": "视频不使用；只使用全国重点文物保护单位、国家5A、中国档案文献遗产、世界文化遗产预备名单等有据称号。"
+    },
+    {
+      "topic": "历史争议",
+      "data": "红旗渠上游/下游河北、河南用水矛盾；1992年盘阳段被炸",
+      "recommendation": "学术资料可注明；宣传视频不建议展开，重点讲跨省协作、山西平顺干部群众支持。"
+    },
+    {
+      "topic": "数据时间",
+      "data": "2025 vs 2026",
+      "recommendation": "视频解说词用“截至2025年”或“60多年来”，避免把2025年数据说成2026年最新。"
+    }
+  ]
+}

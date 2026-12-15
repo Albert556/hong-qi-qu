@@ -1,0 +1,261 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "城关",
+    "modern_name": "林州市城区（原城关）",
+    "beneficiary_status": "有受益大队",
+    "note": "1960年城关公社；今林州市城区/城关、城郊一带。",
+    "source_ids": "S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.81054,
+     36.06739
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "合涧",
+    "modern_name": "合涧镇",
+    "beneficiary_status": "有受益大队",
+    "note": "一干渠末段/红英汇流；一干渠灌溉范围含合涧。",
+    "source_ids": "S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.73701,
+     35.97043
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "原康",
+    "modern_name": "原康镇",
+    "beneficiary_status": "有受益大队",
+    "note": "一干渠灌溉范围（官方9乡镇名单列原康）。",
+    "source_ids": "S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.74988,
+     35.91029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "小店",
+    "modern_name": "桂林镇小店村一带",
+    "beneficiary_status": "有受益大队",
+    "note": "1960年小店公社；今小店村属桂林镇。坐标按小店村。",
+    "source_ids": "S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.80958,
+     35.93596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "茶店",
+    "modern_name": "茶店镇",
+    "beneficiary_status": "有受益大队",
+    "note": "官方统计14个受益公社之一；以饮水/部分灌溉受益为主。",
+    "source_ids": "S02;S12;S15"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.81232,
+     35.83717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "临淇",
+    "modern_name": "临淇镇",
+    "beneficiary_status": "有受益大队（资料有差异）",
+    "note": "部分资料称临淇属“非受益地区”（可能指公社主体）；临淇民工曾承担团结洞施工。",
+    "source_ids": "S28;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.88236,
+     35.78341
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "泽下",
+    "modern_name": "今五龙镇",
+    "beneficiary_status": "有受益大队",
+    "note": "1960年泽下公社；今五龙镇。",
+    "source_ids": "S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.92994,
+     35.76274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "东姚",
+    "modern_name": "东姚镇",
+    "beneficiary_status": "有受益大队",
+    "note": "一干渠灌溉范围（官方9乡镇名单列东姚）；修渠前东姚南大井等井水紧张。",
+    "source_ids": "S01;S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.95584,
+     35.9141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "采桑",
+    "modern_name": "采桑镇",
+    "beneficiary_status": "有受益大队",
+    "note": "一干渠灌溉范围（官方9乡镇名单列采桑）。",
+    "source_ids": "S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.90045,
+     35.99513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "横水",
+    "modern_name": "横水镇",
+    "beneficiary_status": "有受益大队",
+    "note": "一干渠、二干渠灌溉范围。",
+    "source_ids": "S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.915,
+     36.0543
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "河顺",
+    "modern_name": "河顺镇",
+    "beneficiary_status": "有受益大队",
+    "note": "二干渠、三干渠灌溉范围。",
+    "source_ids": "S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.92349,
+     36.16098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "东岗",
+    "modern_name": "东岗镇",
+    "beneficiary_status": "有受益大队",
+    "note": "三干渠灌溉范围。",
+    "source_ids": "S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.92015,
+     36.25754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "任村",
+    "modern_name": "任村镇",
+    "beneficiary_status": "有受益大队",
+    "note": "总干渠、三干渠灌溉范围；红旗渠纪念馆/分水岭在任村镇东南。",
+    "source_ids": "S01;S06;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.80634,
+     36.27604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "石板岩",
+    "modern_name": "石板岩镇",
+    "beneficiary_status": "全社不直接受益",
+    "note": "深山区；官方资料称石板岩公社全境不能直接从红旗渠受益，但仍出工参与修渠。",
+    "source_ids": "S02;S15;S35"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.71948,
+     36.16598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name_1960": "姚村",
+    "modern_name": "姚村镇",
+    "beneficiary_status": "有受益大队",
+    "note": "一干渠、二干渠灌溉范围。",
+    "source_ids": "S07;S12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.80683,
+     36.17761
+    ]
+   }
+  }
+ ],
+ "name": "红旗渠项目：communes_1960"
+}

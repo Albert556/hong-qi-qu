@@ -1,0 +1,744 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "缺水村示例",
+    "name": "桑耳庄",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "桑林茂除夕到黄崖泉挑水、儿媳洒水自尽的悲剧发生地；总干渠经村旁。",
+    "source_ids": "S01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.80709,
+     36.26104
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "缺水村示例",
+    "name": "牛岭山",
+    "modern_area": "任村镇",
+    "branch": "总干渠/青年洞上方",
+    "note": "修渠前严重缺水，40岁以下未婚“光棍汉”30多人（杨贵回忆）。",
+    "source_ids": "S01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.73577,
+     36.34832
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "缺水村示例",
+    "name": "马家山",
+    "modern_area": "河顺镇",
+    "branch": "二干渠",
+    "note": "1950年代修渠引泉入村，成为全县治水典型；后为二干渠沿线。",
+    "source_ids": "S01;S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8723,
+     36.1774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "缺水村示例",
+    "name": "东姚",
+    "modern_area": "东姚镇",
+    "branch": "一干渠",
+    "note": "方圆几十里靠东姚村南大井、合顺厂、白象井等几眼活水井。",
+    "source_ids": "S01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.95584,
+     35.9141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "缺水村示例",
+    "name": "茶店",
+    "modern_area": "茶店镇",
+    "branch": "一干渠",
+    "note": "附近靠茶店、辛店水井；干旱时井旁排队。",
+    "source_ids": "S01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.81232,
+     35.83717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "建筑参考",
+    "name": "高家台",
+    "modern_area": "石板岩镇",
+    "branch": "太行大峡谷",
+    "note": "石街、石院、石板房传统村落，适合作为石板房村落资产参考。",
+    "source_ids": "S24"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6848,
+     36.1132
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "建筑参考",
+    "name": "石板岩",
+    "modern_area": "石板岩镇",
+    "branch": "太行大峡谷",
+    "note": "石板岩镇/石板房；深山区公社，不直接受益。",
+    "source_ids": "S02;S35"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.71948,
+     36.16598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·山西段",
+    "name": "石城",
+    "modern_area": "平顺县石城镇",
+    "branch": "总干渠",
+    "note": "总干渠沿浊漳河右岸经过石城镇。",
+    "source_ids": "S01;S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6406,
+     36.3588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·山西段",
+    "name": "崔家庄",
+    "modern_area": "平顺县石城镇",
+    "branch": "总干渠",
+    "note": "渠首下游附近村庄。",
+    "source_ids": "S03;S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6263,
+     36.3605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·山西段",
+    "name": "青草凹",
+    "modern_area": "平顺县石城镇",
+    "branch": "总干渠",
+    "note": "总干渠山西段沿线。",
+    "source_ids": "S03;S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6441,
+     36.3415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·山西段",
+    "name": "克昌",
+    "modern_area": "平顺县石城镇",
+    "branch": "总干渠",
+    "note": "总干渠山西段沿线，林英渡槽附近。",
+    "source_ids": "S05;S22"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6615,
+     36.3288
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·山西段",
+    "name": "王家庄",
+    "modern_area": "平顺县石城镇",
+    "branch": "总干渠",
+    "note": "王家庄隧洞；吴祖太、李茂德1960-03-28牺牲处。",
+    "source_ids": "S14;S22"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6903,
+     36.3566
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "卢家拐（芦家拐）",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "青年洞位于村西。",
+    "source_ids": "S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.77055,
+     36.35563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "木家庄",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "总干渠沿露水河左岸向南经过。",
+    "source_ids": "S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7887,
+     36.3445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "盘阳",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "盘阳会议（1960-03-06/07）召开地，红旗渠命名地。",
+    "source_ids": "S01;S02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7991,
+     36.3331
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "赵所",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "总干渠沿线。",
+    "source_ids": "S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7994,
+     36.3055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "杨耳庄",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "总干渠沿线（引漳入林动员令有载）。",
+    "source_ids": "S01;S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.77437,
+     36.28645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "白家庄",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "空心坝、南谷洞十孔渡槽；村西临浊河。",
+    "source_ids": "S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7438,
+     36.2558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "尖庄",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "南谷洞渡槽附近。",
+    "source_ids": "S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7578,
+     36.2554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "西坡",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "总干渠转向分水岭的村庄之一。",
+    "source_ids": "S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.79195,
+     36.26936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "南丰",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "总干渠转向分水岭的村庄之一。",
+    "source_ids": "S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.79703,
+     36.25876
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "清沙",
+    "modern_area": "任村镇",
+    "branch": "总干渠",
+    "note": "总干渠分水岭前的村庄。",
+    "source_ids": "S05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.82971,
+     36.24753
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "总干渠·林州段",
+    "name": "坟头（分水岭）",
+    "modern_area": "任村镇",
+    "branch": "总干渠终点",
+    "note": "坟头岭/分水岭；红旗渠纪念馆、分水闸附近。",
+    "source_ids": "S06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.79905,
+     36.22032
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "一干渠",
+    "name": "水河",
+    "modern_area": "姚村镇/黄华一带",
+    "branch": "一干渠",
+    "note": "一干渠经水河、黑龙庙、田家沟一带。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.78245,
+     36.22463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "一干渠",
+    "name": "黄华",
+    "modern_area": "黄华镇",
+    "branch": "一干渠",
+    "note": "一干渠沿线；黄华以下渠底宽6米、渠深2.7米。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.736,
+     36.0922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "一干渠",
+    "name": "桃园",
+    "modern_area": "黄华镇",
+    "branch": "一干渠",
+    "note": "桃园渡桥；一干渠27+186处桃园分干渠分出。",
+    "source_ids": "S06;S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.7275,
+     36.0521
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "申家岗",
+    "modern_area": "姚村镇",
+    "branch": "二干渠",
+    "note": "二干渠沿猫儿岭经申家岗。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8234,
+     36.1832
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "焦家屯",
+    "modern_area": "姚村镇",
+    "branch": "二干渠",
+    "note": "二干渠沿线。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8339,
+     36.1771
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "马家山",
+    "modern_area": "河顺镇",
+    "branch": "二干渠",
+    "note": "二干渠沿线；修渠前缺水村。",
+    "source_ids": "S01;S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8723,
+     36.1774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "庞村",
+    "modern_area": "河顺镇",
+    "branch": "二干渠",
+    "note": "二干渠沿线；庞村以下渠底宽2.4/1.7米。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9003,
+     36.1692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "东皇木（皇墓）",
+    "modern_area": "河顺镇",
+    "branch": "二干渠",
+    "note": "夺丰渡槽在村东北。",
+    "source_ids": "S06;S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9341,
+     36.1344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "张家井",
+    "modern_area": "二干渠沿线",
+    "branch": "二干渠",
+    "note": "二干渠沿线。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9521,
+     36.0959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "乔家屯",
+    "modern_area": "二干渠沿线",
+    "branch": "二干渠",
+    "note": "二干渠沿线。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9516,
+     36.0604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "二干渠",
+    "name": "马店",
+    "modern_area": "横水镇",
+    "branch": "二干渠",
+    "note": "二干渠终点。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9721,
+     36.0667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "三干渠",
+    "name": "仙岩",
+    "modern_area": "三干渠沿线",
+    "branch": "三干渠",
+    "note": "三干渠从分水岭上游560米处向东北，经仙岩村。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.84834,
+     36.23939
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "三干渠",
+    "name": "下燕科（下砚科）",
+    "modern_area": "三干渠沿线",
+    "branch": "三干渠",
+    "note": "曙光洞西口；三干渠第二支渠/曙光洞一带。",
+    "source_ids": "S06;S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8602,
+     36.24682
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "三干渠",
+    "name": "东卢寨",
+    "modern_area": "东岗镇",
+    "branch": "三干渠",
+    "note": "曙光洞东口；三干渠终点。",
+    "source_ids": "S06;S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.88632,
+     36.26535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "三干渠",
+    "name": "西卢寨",
+    "modern_area": "东岗镇",
+    "branch": "三干渠",
+    "note": "三干渠卢寨岭沿线村庄。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8755,
+     36.26405
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "三干渠",
+    "name": "东岗",
+    "modern_area": "东岗镇",
+    "branch": "三干渠",
+    "note": "三干渠灌溉范围。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.92015,
+     36.25754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "三干渠",
+    "name": "付家沟",
+    "modern_area": "河顺镇",
+    "branch": "三干渠",
+    "note": "三干渠第三支渠穿珠砂砣隧洞进入河顺镇北部。",
+    "source_ids": "S07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9453,
+     36.194
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "category": "非直接受益/团结洞",
+    "name": "临淇",
+    "modern_area": "临淇镇",
+    "branch": "—",
+    "note": "临淇公社属于资料所称“非受益地区”；民工承担团结洞（长26米、高5米、宽6.3米，1960-11—1961-06）。",
+    "source_ids": "S28"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.88236,
+     35.78341
+    ]
+   }
+  }
+ ],
+ "name": "红旗渠项目：representative_sites"
+}
